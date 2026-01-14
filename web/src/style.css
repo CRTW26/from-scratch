@@ -1,0 +1,43 @@
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1f2933;
+  background: #f5f7fb;
+}
+
+body {
+  margin: 0;
+  padding: 32px;
+}
+
+#app {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+}
+
+select,
+button {
+  font-size: 1rem;
+  padding: 8px 12px;
+}
+
+.output {
+  padding: 16px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  min-height: 80px;
+}
+
+.error {
+  color: #b91c1c;
+}
